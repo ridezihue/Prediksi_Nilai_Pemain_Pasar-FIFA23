@@ -1,0 +1,8 @@
+streamlit>=1.36
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+matplotlib
+seaborn
