@@ -40,7 +40,7 @@ def run(df):
     return core.run_all(df)
 
 
-PREPARED = os.path.join('data', 'fifa23_eropa.csv')
+PREPARED = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'fifa23_eropa.csv')
 st.title('⚽ Prediksi Nilai Pasar Pemain Liga Eropa (FIFA 23)')
 st.caption('Analisis Data Multivariat, Kelompok 11 · S1 Kecerdasan Artifisial UNESA · '
            'Perbandingan OLS, Stepwise AIC, dan Ridge')
